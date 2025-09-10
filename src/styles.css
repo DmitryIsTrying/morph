@@ -1,1 +1,120 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'fonts.css';
+@import 'margins.css';
+
+:root {
+    --primary-color: black;
+    --secondary-color: #ffff;
+    --future-color: #AE7AFF;
+    --shadow-color: #5F646D;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 500;
+    background-image: url(/assets/images/login-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.skill-tag {
+    padding: 0 8px;
+    border-radius: 4px;
+    border: 1px solid var(--secondary-color);
+    display: inline;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 24px;
+    height: 24px;
+}
+
+.btn {
+    border: none;
+    background-color: var(--future-color);
+    color: var(--primary-color);
+    padding: 10px 20px;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 4px;
+    border: 1px solid var(--primary-color);
+}
+
+.btn:hover {
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.btn-shadow::before {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    right: -4px;
+    background: var(--shadow-color);
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    border-radius: 4px;
+    opacity: 1;
+    transition: transform 0.3s ease;
+}
+
+.btn-shadow:hover::before {
+    opacity: 0.1;
+    transform: translate(-4px, -4px);
+}
+
+.btn-shadow {
+    position: relative;
+}
+
+.h1 {
+    font-size: 48px;
+    line-height: 56px;
+    font-weight: 800;
+}
+
+.h6 {
+    font-size: 18px;
+    line-height: 24px;
+    font-weight: 800;
+}
+
+.subtitle {
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.control-label {
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 16px;
+    display: block;
+}
+
+.control-input {
+    display: block;
+    border: 1px solid var(--secondary-color);
+    border-radius: 4px;
+    padding: 12px 20px;
+    background-color: var(--primary-color);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 22px;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--secondary-color);
+    width: 100%;
+}

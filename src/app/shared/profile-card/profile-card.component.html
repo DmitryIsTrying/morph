@@ -1,0 +1,26 @@
+@if(profile){
+<div class="profile-card">
+    <div class="avatar-name">
+        <img [src]="profile.avatarUrl | imageUrl" [alt]="profile.firstName" class="profile-avatar" />
+        <div class="profile-name">
+            <strong class="h6">{{profile.firstName}} {{profile.lastName}}</strong>
+            <span class="subtitle">{{profile.username}}</span>
+        </div>
+    </div>
+    <div class="profile-description">
+        {{profile.description}}
+    </div>
+    <div class="profile-tags">
+        @for(skill of profile.stack; track skill) {
+        <div class="skill-tag">
+            {{skill}}
+        </div>
+        }
+    </div>
+    <div class="profile-action-btns">
+        <button class="btn">
+            Подписаться
+        </button>
+    </div>
+</div>
+}
